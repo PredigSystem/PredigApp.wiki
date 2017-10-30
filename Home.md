@@ -1,6 +1,6 @@
 Welcome to the PredigApp wiki!
 
-#Sprints
+# Sprints
 * 1st Sprint
 * 2nd Sprint
 * 3th Sprint
