@@ -16,4 +16,16 @@ Full document [here](https://drive.google.com/file/d/11Vu-Rj1bQWY_hWePEG3bm4dAHV
 1. Basic App navigation
 2. Layout design
 
+#  Sprint Planning Meeting
 
+* There is a team meeting every Monday.
+* We discuss all the work done and the pending.
+* The planning for this sprint is available in TODO List section.
+* Each team component choose one issue to be done during the next days. Every finished issue is pushed to master branch and discussed with the other team members.
+
+#  Sprint Daily Meetings
+
+## 30/10/2017 and 31/10/2017
+
+* All the requirements were decided.
+* The first sprint planning was defined and divided into different tasks.
