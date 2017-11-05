@@ -25,7 +25,10 @@ Full document [here](https://drive.google.com/file/d/11Vu-Rj1bQWY_hWePEG3bm4dAHV
 
 #  Sprint Daily Meetings
 
-## 30/10/2017 and 31/10/2017
+## Sprint Planning (30/10/2017)
 
 * All the requirements were decided.
+
+## Sprint Planning (31/10/2017)
+
 * The first sprint planning was defined and divided into different tasks.
