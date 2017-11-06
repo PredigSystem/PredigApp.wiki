@@ -6,3 +6,6 @@ Welcome to the PredigApp wiki!
 * [3th Sprint](https://github.com/PredigSystem/PredigApp/wiki/Third-Sprint)
 * [4th Sprint](https://github.com/PredigSystem/PredigApp/wiki/Foutrh-Sprint)
 * [5th Sprint](https://github.com/PredigSystem/PredigApp/wiki/Fifth-Sprint)
+
+# Other
+* [Management Comments and Notes](https://github.com/PredigSystem/PredigApp/wiki/Management-Comments-and-Notes)
