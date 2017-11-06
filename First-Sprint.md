@@ -64,6 +64,8 @@ The team members decided to divide the work following:
 * A first hand drawn prototype is done. The application structure now is more clear.
 * The Github project is created and we start to develop the first layouts.
 * Requirements document is needed.
+* Architecture of the application:
+![alt text](https://www.dropbox.com/s/cn1k5to414uczl4/Architecture.png?raw=1)
 
 ## 30/10 and 31/10
 
