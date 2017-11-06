@@ -49,10 +49,26 @@ The team members decided to divide the work following:
 
 #  Sprint Daily Meetings
 
-## Sprint Planning (30/10/2017)
+## 16/10 17/10 and 18/10
+
+* Focus group needs to be prepared.
+* It's very important to decide the correct topics to be discussed to get more information.
+* Every member of the group will present some topics. The most interesting will be exposed.
+* Slides presentation is also needed.
+
+## 23/10 24/10 and 25/10
+
+* The focus group it's already done.
+* Lots of ideas and features appeared.
+* The conclusion and analysis report needs to be done.
+* A first hand drawn prototype is done. The application structure now is more clear.
+* The Github project is created and we start to develop the first layouts.
+* Requirements document is needed.
+
+## 30/10 and 31/10
 
 * All the requirements were decided.
-
-## Sprint Planning (31/10/2017)
-
 * The first sprint planning was defined and divided into different tasks.
+* The first layouts are finished and the Requirements document is structured.
+* The tasks estimation time is defined.
+* The tasks are divided according to its estimation time.
