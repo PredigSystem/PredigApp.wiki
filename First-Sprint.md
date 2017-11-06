@@ -107,3 +107,18 @@ Possible options:
 * patient: User
 * reason: String
 * date: Date
+
+# WebApp
+
+The team members decided to create a simple WebApp prototype.
+Doctors will access the website to use the application. The functionalities of this webapp are:
+
+* As simple as possible.
+* Doctors will have a patient's list.
+* Doctors will be able to create new users (patients).
+* Each patient have his personal dashboard with all the data and some charts. The website will also show some notifications if the patient's blood pressure is not normal.
+* Doctors will be able to access to the patient's schedule and create new visits.
+* Doctors are the responsibles of creating the new blood pressure measurements routines.
+
+
+Website template code can be found [here](https://github.com/PredigSystem/PredigWebApp-prototype). Check out the [demo].(https://predigsystem-webapp.herokuapp.com/login.html)
