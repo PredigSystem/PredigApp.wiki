@@ -122,4 +122,4 @@ Doctors will access the website to use the application. The functionalities of t
 * Doctors are the responsibles of creating the new blood pressure measurements routines.
 
 
-Website template code can be found [here](https://github.com/PredigSystem/PredigWebApp-prototype). Check out the [demo].(https://predigsystem-webapp.herokuapp.com/login.html)
+Website template code can be found [here](https://github.com/PredigSystem/PredigWebApp-prototype). Check out the [demo](https://predigsystem-webapp.herokuapp.com/login.html).
