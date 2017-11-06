@@ -4,7 +4,8 @@
    * [Requirements document](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#requirements-document)
    * [Prototype](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#prototype)
 * [Sprint Planning Meeting](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-planning-meeting)
-* [Sprint Daily Meetingss](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-daily-meetings)
+* [Sprint Daily Meetings](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-daily-meetings)
+* [Data Model](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#data-model)
 
 # TODO List:
 ## Requirements document
@@ -74,3 +75,28 @@ The team members decided to divide the work following:
 * The first layouts are finished and the Requirements document is structured.
 * The tasks estimation time is defined.
 * The tasks are divided according to its estimation time.
+
+# Data Model
+![alt text](https://www.dropbox.com/s/q9rz8jeavf3lzu6/DataModel.jpg?raw=1)
+
+## User
+
+* nif: String (Primary Key)
+* name: String
+* phone: Number
+* adress: String
+* createdAt: Date
+
+## Role
+
+Possible options:
+* DOCTOR
+* PATIENT
+* ADMIN
+
+## BloodPressure
+
+* systolic: Double
+* diastolic: Double
+* date: Date
+* position: String
