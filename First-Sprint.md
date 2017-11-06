@@ -100,3 +100,10 @@ Possible options:
 * diastolic: Double
 * date: Date
 * position: String
+
+## VisitDoctor
+
+* doctor: User
+* patient: User
+* reason: String
+* date: Date
