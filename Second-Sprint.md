@@ -1,1 +1,25 @@
-# Second Sprint
+# TODO List
+
+* Server database development.
+* Get the Blood Pressure device and start working with its connection.
+* Improve the prototype views design.
+* User settings layout.
+* Connection with Google Maps API for getting the nearest Pharmacies and Hospitals.
+
+
+# Sprint Planning Meeting
+
+The team has continued having a meeting every Monday afternoon.
+The prototype is finished. The team members should improve it and start coding some features. The most important thing is to create a database server and the blood pressure device connection. For the second thing, we need the device first.
+
+Some others features can be also done like Settings layout and start working with Google Maps API. 
+The Google Maps API will be used for localize the nearest pharmacies and hospitals.
+
+# Sprint Daily Meetings
+
+## 07/11 and 08/11
+
+* Second sprint just started. The revisor comments must be checked.
+* We need to develop the server database to start working.
+* There are some things of the prototype that needs to be changed.
+* We also need a device to continue working. If we can get it, we will try to connect it to the app.
