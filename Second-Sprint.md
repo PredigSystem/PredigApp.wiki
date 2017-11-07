@@ -17,7 +17,7 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 
 # Sprint Daily Meetings
 
-## 07/11 and 08/11
+##  07/11 and 08/11
 
 * Second sprint just started. The revisor comments must be checked.
 * We need to develop the server database to start working.
