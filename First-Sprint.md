@@ -5,6 +5,7 @@
    * [Prototype](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#prototype)
 * [Sprint Planning Meeting](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-planning-meeting)
 * [Sprint Daily Meetings](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-daily-meetings)
+* [Sprint Review and Retrospective Meetings](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#sprint-review-and-retrospective-meetings)
 * [Data Model](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#data-model)
 * [WebApp](https://github.com/PredigSystem/PredigApp/wiki/First-Sprint#webapp)
 
