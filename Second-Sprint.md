@@ -9,9 +9,12 @@
 
 # Sprint Planning Meeting
 
+* Project Leader: Didac Florensa
+
 The team has continued having a meeting every Monday afternoon.
 The prototype is finished. The team members should improve it and start coding some features. The most important thing is to create a database server and the blood pressure device connection. For the second thing, we need the device first.
 
+If server database storage is not available, an internal database storage could be used to continue working.
 Some others features can be also done like Settings layout and start working with Google Maps API. 
 The Google Maps API will be used for localize the nearest pharmacies and hospitals.
 
