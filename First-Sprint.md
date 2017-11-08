@@ -77,6 +77,16 @@ The team members decided to divide the work following:
 * The tasks estimation time is defined.
 * The tasks are divided according to its estimation time.
 
+#  Sprint Review and Retrospective Meetings
+
+* The workflow is good.
+* Documentation is already done.
+* All the project code and operations must be known for all the team members. If one of the members decide to use an specific library or whatever, other members should be notified.
+* WebApp prototype is an extra work but it is fine.
+* The next sprint goals must be decided as soon as possible. We have to think about how to get a device and how will the server database be.
+* If server database is not available, an internal database storage can be used.
+* The Project Leader has to change.
+
 # Data Model
 ![alt text](https://www.dropbox.com/s/q9rz8jeavf3lzu6/DataModel.jpg?raw=1)
 
