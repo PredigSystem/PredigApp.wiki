@@ -29,6 +29,8 @@ Full document [here](https://drive.google.com/file/d/11Vu-Rj1bQWY_hWePEG3bm4dAHV
 
 #  Sprint Planning Meeting
 
+* Project Leader: Pau Balaguer
+
 Every Monday there is a team meeting. There, we discuss all the work done and the pending one. The first meetings were focused on the focus group session. After that, all the discussed topics were concluded by developing a hand drawn prototype.
 The most important things for this Sprint are:
 * **Login layout:** Users will be able to log in by email/password mode. The registration of new users must be done by the doctor in the [WebApp](https://predigsystem-webapp.herokuapp.com/login.html).
