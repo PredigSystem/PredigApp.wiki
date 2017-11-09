@@ -26,3 +26,5 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * We need to develop the server database to start working.
 * There are some things of the prototype that needs to be changed.
 * We also need a device to continue working. If we can get it, we will try to connect it to the app.
+
+## 13/11
