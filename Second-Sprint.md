@@ -27,4 +27,10 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * There are some things of the prototype that needs to be changed.
 * We also need a device to continue working. If we can get it, we will try to connect it to the app.
 
-## 13/11
+## 13/11, 14/11 and 15/11
+
+* Some issues from second sprint are finished.
+* The pending issues are divided between three group members.
+* The device will not arrive before the sprint delivery so the Bluetooth connection won't be ready.
+* To continue working with database, we will start with a local database.
+* If it is possible, we will try to start working with the database server. We don't know yet if teachers will enable us the server access.
