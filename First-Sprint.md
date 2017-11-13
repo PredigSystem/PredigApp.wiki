@@ -91,7 +91,7 @@ The team members decided to divide the work following:
 * The Project Leader has to change.
 
 # Data Model
-![alt text](https://www.dropbox.com/s/q9rz8jeavf3lzu6/DataModel.jpg?raw=1)
+![alt text](https://www.dropbox.com/s/ldmdypgt7d9vxcu/DataModel.png?raw=1)
 
 ## User
 
