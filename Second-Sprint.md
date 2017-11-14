@@ -34,3 +34,6 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * The device will not arrive before the sprint delivery so the Bluetooth connection won't be ready.
 * To continue working with database, we will start with a local database.
 * If it is possible, we will try to start working with the database server. We don't know yet if teachers will enable us the server access.
+* The sprint delivery will be one week later than the expected one so more issues will be added to the sprint.
+* At the moment, the work flow is really good. Our "ZenHub" Burndown report looks like this:
+![alt text](https://www.dropbox.com/s/rxatn98ut2gvsta/2ndSprintReport.png?raw=1)
