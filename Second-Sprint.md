@@ -35,5 +35,5 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * To continue working with database, we will start with a local database.
 * If it is possible, we will try to start working with the database server. We don't know yet if teachers will enable us the server access.
 * The sprint delivery will be one week later than the expected one so more issues will be added to the sprint.
-* At the moment, the work flow is really good. Our "ZenHub" Burndown report looks like this:
+* At the moment, the work flow is really good. In fact, we are working more than the expected because of the deadline. Actually, our "ZenHub Burndown Report" looks like this:
 ![alt text](https://www.dropbox.com/s/rxatn98ut2gvsta/2ndSprintReport.png?raw=1)
