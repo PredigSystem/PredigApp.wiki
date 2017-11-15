@@ -38,4 +38,4 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * At the moment, the work flow is really good. In fact, we are working more than the expected because of the deadline. Actually, our "ZenHub Burndown Report" looks like this:
 ![alt text](https://www.dropbox.com/s/rxatn98ut2gvsta/2ndSprintReport.png?raw=1)
 
-##20/11, 21/11 and 22/11
+## 20/11, 21/11 and 22/11
