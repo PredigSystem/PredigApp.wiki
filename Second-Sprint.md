@@ -44,5 +44,6 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 * Each member has finished his tasks. All of them has almost similar difficulty.
 * Monday class is about Database Server so this week we are going to focus our work on it.
 * Some issues about the Android App are still remaining.
+* We also have good news about the blood pressure device. University will buy it. The model that probably they will buy offers an [opened API available on GitHub](https://github.com/iHealthDeviceLabs/iHealthDeviceLabs-Android).
 * Actually, our "ZenHub Burndown Report" looks like this:
 ![alt text](https://www.dropbox.com/s/dkcd54t6i7cimer/2ndsprint.png?raw=1)
