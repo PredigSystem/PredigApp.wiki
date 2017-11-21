@@ -39,3 +39,10 @@ The Google Maps API will be used for localize the nearest pharmacies and hospita
 ![alt text](https://www.dropbox.com/s/rxatn98ut2gvsta/2ndSprintReport.png?raw=1)
 
 ## 20/11, 21/11 and 22/11
+
+* Work flow is going very well.
+* Each member has finished his tasks. All of them has almost similar difficulty.
+* Monday class is about Database Server so this week we are going to focus our work on it.
+* Some issues about the Android App are still remaining.
+* Actually, our "ZenHub Burndown Report" looks like this:
+![alt text](https://www.dropbox.com/s/dkcd54t6i7cimer/2ndsprint.png?raw=1)
