@@ -14,4 +14,3 @@
 * Like a lot the management you performed. 
 * Well managed the device purchase :)
 * Linkage with Heroku (Like it)
-*
