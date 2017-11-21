@@ -9,3 +9,9 @@
 * There is not a complete list of the requirements in the product backlog. 
 * There is not present some initial tasks defined during the first class and referring to: (i) Requirements definition; (ii) Architecture definition; (iii) Data models; and (iv) Initial application mock-up construction. 
 * All tasks has to be defined with the title and a description just to know the work to be performed. 
+
+## Revision 21/11/2017
+* Like a lot the management you performed. 
+* Well managed the device purchase :)
+* Linkage with Heroku (Like it)
+*
