@@ -5,7 +5,7 @@
 * Configure and deploy server database.
 * Improve the new FAQ section.
 * Add a dynamic Calendar Data.
-* Connection with device (If we have the device).
+* Start working with the device API and its functioning.
 * Translate messages to Catalan and Spanish language.
 * Improve Map layout with more options for the user
 
