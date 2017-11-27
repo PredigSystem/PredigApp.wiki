@@ -7,3 +7,21 @@
 * Add a dynamic Calendar Data.
 * Connection with device (If we have the device).
 * Translate messages to Catalan and Spanish language.
+
+# Sprint Planning Meeting
+
+* Project Leader: Sultan Beisen
+
+Android application is almost finished. Some improvements and changes are still needed but the features are all done and working. During this sprint two of the group members will be focused on the server side and the other one will be focused on improving some layouts and android functionalities. Also, all the second spring review comments will be taken into account.
+
+The device purchase is going good. Probably we will have it ready during this weeks. If the device is available before 4th December, we will add some issues for its connection.
+
+# Sprint Daily Meetings
+
+##  27/11, 28/11 and 29/11
+* The second sprint just finished. The android app is almost done (at least the features).
+* This sprint's main goal will be the server database.
+* Some layouts from android app will be improved by one of the team members.
+* Product backlog from this sprint is ready, if the blood pressure device is ready soon, some new issues will be added. 
+
+##  04/12 and 05/12
