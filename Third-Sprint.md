@@ -15,7 +15,7 @@
 
 Android application is almost finished. Some improvements and changes are still needed but the features are all done and working. During this sprint two of the group members will be focused on the server side and the other one will be focused on improving some layouts and android functionalities. Also, all the second spring review comments will be taken into account (map improvement as an example).
 
-The device purchase is going good. Probably we will have it ready during this weeks. If the device is available before 4th December, we will add some issues for its connection.
+This Monday we received the blood pressure device so some issues will be added in order to start working with them. First steps with its exploration and connectivity will be done.
 
 # Sprint Daily Meetings
 
