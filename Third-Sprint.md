@@ -26,3 +26,7 @@ This Monday we received the blood pressure device so some issues will be added i
 * Product backlog from this sprint is ready, if the blood pressure device is ready soon, some new issues will be added. 
 
 ##  04/12 and 05/12
+* The android work for this sprint is almost done. We have to focus on the server side.
+* The database configuration is giving some us some problems. This week we will be working on it.
+* The Blood Pressure device API study is done but we cannot continue working on it because we don't have the access yet. We are waiting the response.
+* Financial Plan Document is needed for this sprint so, we will also be working on it.
