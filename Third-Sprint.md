@@ -30,3 +30,10 @@ This Monday we received the blood pressure device so some issues will be added i
 * The database configuration is giving some us some problems. This week we will be working on it.
 * The Blood Pressure device API study is done but we cannot continue working on it because we don't have the access yet. We are waiting the response.
 * Financial Plan Document is needed for this sprint so, we will also be working on it.
+
+## 11/12
+* Today is the last sprint day. All the work is almost done.
+* We finally have access to the Blood Pressure Device API. For the next sprint we will be focused on it.
+* RESTFull server is almost done. Some security elements are still needed but it works. The server deployment will be done the next sprint.
+* Android connection to server API is done.
+* Financial plan document is done.
