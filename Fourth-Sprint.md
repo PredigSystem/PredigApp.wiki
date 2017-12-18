@@ -28,3 +28,9 @@ The Calendar view is giving us some problems. This sprint we will try to fix it 
 * With the Blood Pressure API available, we are able to start testing the connection.
 * Some API thins needs an improvement.
 * WebApp views will be our next goal.
+
+## 18/12, 19/12 and 20/12
+* This weekend we have been focused on the financial plan document and the API side.
+* For this week the device connection and the doctor's webpage will be started.
+* Some improvements in the android app will be also done.
+* The security, UI design and other improvements are now in background. The most important things now are the basic ones to get the alpha version ready. 
