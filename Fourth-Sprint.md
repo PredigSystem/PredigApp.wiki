@@ -34,3 +34,10 @@ The Calendar view is giving us some problems. This sprint we will try to fix it 
 * For this week the device connection and the doctor's webpage will be started.
 * Some improvements in the android app will be also done.
 * The security, UI design and other improvements are now in background. The most important things now are the basic ones to get the alpha version ready. 
+
+## 27/12, 28/12 and 29/12
+* The device connection and data transfer is working.
+* The doctors website development has started.
+* Some UI design changes and improvements have been done.
+* Financial plan document is almost finished. Only some little sections are still missing.
+* The API connection and methods is completed.
