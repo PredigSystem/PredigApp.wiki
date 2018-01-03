@@ -41,3 +41,10 @@ The Calendar view is giving us some problems. This sprint we will try to fix it 
 * Some UI design changes and improvements have been done.
 * Financial plan document is almost finished. Only some little sections are still missing.
 * The API connection and methods is completed.
+
+## 02/01, 03/01 and 04/01
+* This is the last sprint week.
+* The Doctors web is almost done.
+* The Financial plan is finished.
+* The app features are almost finished. Only local database is still not done.
+* This week all the application first version will be ready.
